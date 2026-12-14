@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="عرض جامعي عن تاريخ كرة القدم وتطوّر قوانينها وسلّم المخالفات">
+<title>تاريخ كرة القدم وتطوّر قوانينها</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1410;--panel:#16231c;--accent:#d6ff64;--ink:#f8fbf3;--muted:#c4d1c7;--edge:#34463a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100dvh;display:flex;flex-direction:column}button,a{font:inherit}button{cursor:pointer;color:var(--ink);background:#182820;border:1px solid var(--edge);border-radius:10px;padding:.65rem .95rem}button:hover:not(:disabled),button[aria-current=true]{border-color:var(--accent);color:var(--accent)}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}a{color:var(--accent)}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(14px,4vw,58px);background:#101b15}header{border-bottom:1px solid var(--edge);flex-wrap:wrap}.brand{font-weight:bold;color:var(--accent)}nav,.controls,.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}nav button{font-size:.9rem}.progress{height:4px;background:#29392e}.progress span{display:block;height:100%;background:var(--accent);transition:width .35s ease}main{flex:1;display:grid;align-items:stretch}.slide{display:grid;align-content:center;min-height:clamp(530px,76vh,850px);padding:clamp(22px,5vw,76px);gap:24px;position:relative}.slide[hidden]{display:none}.slide.enter{animation:appear .45s ease both}@keyframes appear{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:none}}.hero{background:linear-gradient(267deg,#070e0bee 12%,#08110cc9 43%,#08110c20 100%),linear-gradient(0deg,#070e0be0,transparent 45%),url('arena.webp') center/cover}.hero .copy{max-width:760px}.split{grid-template-columns:1.08fr 1fr;align-items:center;gap:clamp(24px,5vw,78px)}.eyebrow{color:var(--accent);font-weight:bold;font-size:clamp(.9rem,1.4vw,1.15rem);margin:0 0 1rem}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(3rem,7.3vw,7rem);line-height:1.15;letter-spacing:-.045em}h1 span{display:block;color:var(--accent)}h2{font-size:clamp(2rem,4.6vw,4.6rem);line-height:1.23;margin-bottom:1.05rem}h3{font-size:clamp(1.12rem,1.9vw,1.55rem);line-height:1.6}p,li{line-height:1.85}.lead{font-size:clamp(1.04rem,1.9vw,1.45rem);color:var(--muted);max-width:58ch;margin-top:.8rem}.names{margin-top:1.7rem;color:var(--ink);font-weight:bold}.primary{background:var(--accent);color:#162000;border-color:var(--accent);font-weight:bold}.primary:hover:not(:disabled){background:#e8ffa8;color:#162000}.hero button{margin-top:1.4rem}.photo img{display:block;width:100%;height:clamp(220px,47vh,510px);object-fit:cover;border-radius:16px;border:1px solid var(--edge)}.photo figcaption{color:var(--muted);padding-top:9px;font-size:.9rem;line-height:1.6}.archive img{image-rendering:auto}.stack{display:grid;gap:12px;margin-top:14px}.event{padding:12px 16px;border-inline-start:3px solid var(--accent);background:var(--panel);border-radius:10px;line-height:1.75}.event b{color:var(--accent);margin-inline-end:.5rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--edge);background:var(--panel);padding:clamp(15px,2vw,28px);border-radius:16px;display:grid;align-content:start;gap:10px}.card p{color:var(--muted)}.card strong{font-size:1.08rem}.card.yellow{border-top:4px solid #ffda58}.card.red{border-top:4px solid #ff777b}.card.neutral{border-top:4px solid #b7c8bc}.yellow strong{color:#ffda58}.red strong{color:#ff969a}.note{font-size:1rem;color:var(--muted)}details{border:1px solid var(--edge);border-radius:10px;padding:12px 16px;background:var(--panel)}summary{cursor:pointer;font-weight:bold}details p,details ul{margin-top:.6rem}footer{border-top:1px solid var(--edge);flex-wrap:wrap}output{direction:ltr;color:var(--muted);font-variant-numeric:tabular-nums}.keyhint{color:var(--muted);font-size:.85rem}
+@media(max-width:770px){.split,.grid{grid-template-columns:1fr}.slide{min-height:calc(100dvh - 155px)}.photo img{height:260px}.hero{background-position:58% center}.keyhint{display:none}nav{width:100%}nav button{flex:auto;padding:.5rem .35rem}.slide{gap:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">تاريخ كرة القدم</div>
+  <nav aria-label="محاور العرض">
+    <button data-go="1">التقديم العام</button>
+    <button data-go="2">تاريخ اللعبة</button>
+    <button data-go="5">تاريخ القوانين</button>
+  </nav>
+</header>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<main>
+<section class="slide hero" id="cover" aria-labelledby="title">
+  <div class="copy">
+    <p class="eyebrow">تاريخ الرياضة والأنشطة البدنية</p>
+    <h1 id="title">تاريخ كرة القدم <span>وتطوّر قوانينها</span></h1>
+    
+    <p class="names">إعداد وتقديم · يوسف، أمين باركي، إلياس مجي</p>
+    <button class="primary" data-go="1">ابدأ العرض</button>
+  </div>
+</section>
+<section class="slide split" id="overview" hidden>
+  <div>
+    <p class="eyebrow">المحور الأول · يوسف</p>
+    <h2>تقديم عام حول كرة القدم</h2>
+    
+    <div class="stack">
+      <div class="event"><b>بدنيًا</b> الجري والتنسيق</div>
+      <div class="event"><b>تربويًا</b> التعاون واحترام القواعد</div>
+      <div class="event"><b>اجتماعيًا</b> المدارس والأحياء والأندية</div>
+    </div>
+  </div>
+  <figure class="photo"><img src="youth.webp" alt="لاعبون وحكم خلال مباراة لكرة القدم بين فرق شبابية"><figcaption>مباراة كرة قدم شبابية في أوغندا</figcaption></figure>
+</section>
+<section class="slide" id="origins" hidden>
+  <div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>من ألعاب الكرة إلى كرة القدم الحديثة</h2></div>
+  <div class="grid">
+    <article class="card"><h3>تسوجو وكيماري</h3></article>
+    <article class="card"><h3><bdi>1863</bdi> · القواعد الأولى في لندن</h3></article>
+    <article class="card"><h3><bdi>1904</bdi> · تأسيس الفيفا</h3></article>
+  </div>
+</section>
+<section class="slide split" id="world" hidden>
+  <div>
+    <p class="eyebrow">المحور الثاني · أمين باركي</p>
+    <h2>كرة القدم تصبح عالمية</h2>
+    <div class="stack">
+      <div class="event"><b>1930</b> أول كأس عالم للرجال · الأوروغواي</div>
+      <div class="event"><b>1991</b> أول كأس عالم للسيدات · الصين</div>
+    </div>
+  </div>
+  <figure class="photo archive"><img src="final.webp" alt="صورة أرشيفية بالأبيض والأسود من نهائي الأوروغواي والأرجنتين سنة 1930"><figcaption>الأوروغواي والأرجنتين · نهائي أول كأس عالم للرجال، 1930</figcaption></figure>
+</section>
+<section class="slide" id="morocco" hidden>
+  <div>
+    <p class="eyebrow">المحور الثاني · أمين باركي</p>
+    <h2>المغرب في كأس العالم</h2>
+    <div class="grid">
+      <article class="card"><h3>2022 · نصف نهائي مونديال قطر</h3></article>
+      <article class="card"><h3>2023 · أول مشاركة مغربية في مونديال السيدات</h3></article>
+    </div>
+  </div>
+</section>
+<section class="slide split" id="laws" hidden>
+  <div>
+    <p class="eyebrow">المحور الثالث · إلياس مجي</p>
+    <h2>تاريخ قوانين كرة القدم</h2>
+    <div class="stack">
+      <div class="event"><b>1886</b> تأسيس المجلس الدولي لكرة القدم <bdi>IFAB</bdi></div>
+      <div class="event"><b>1891</b> إدخال ركلة الجزاء</div>
+      <div class="event"><b>1970</b> البطاقتان الصفراء والحمراء</div>
+      <div class="event"><b>1992</b> قانون إعادة الكرة إلى الحارس</div>
+      <div class="event"><b>2018</b> اعتماد حكم الفيديو المساعد <bdi>VAR</bdi></div>
+    </div>
+  </div>
+  <figure class="photo"><img src="ref.webp" alt="الحكم هومبرتو بانخوي يشهر البطاقة الصفراء خلال مباراة"><figcaption>إشهار البطاقة الصفراء</figcaption></figure>
+</section>
+<section class="slide" id="scale" hidden>
+  <div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>سُلّم المخالفات</h2></div>
+  <div class="grid">
+    <article class="card neutral"><h3>الإهمال</h3><strong>دون بطاقة</strong></article>
+    <article class="card yellow"><h3>التهوّر</h3><strong>إنذار · بطاقة صفراء</strong></article>
+    <article class="card red"><h3>القوة المفرطة</h3><strong>طرد · بطاقة حمراء</strong></article>
+  </div>
+</section>
+<section class="slide" id="example" hidden>
+  <div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>كيف يُستأنف اللعب؟</h2></div>
+  <div class="grid">
+    <article class="card"><h3>ركلة حرّة مباشرة</h3><strong>خارج منطقة الجزاء</strong></article>
+    <article class="card"><h3>ركلة جزاء</h3><strong>داخل منطقة الجزاء</strong></article>
+    <article class="card"><h3>القرار التأديبي</h3><strong>تقدير درجة التدخّل</strong></article>
+  </div>
+</section>
+<section class="slide" id="conclusion" hidden>
+  <div><p class="eyebrow">خاتمة العرض</p><h2>من قواعد مشتركة إلى لعبة عالمية</h2></div>
+  <details><summary>سؤال للنقاش</summary><p>هل يمكن أن يحتسب الحكم ركلة جزاء دون إشهار بطاقة؟</p></details>
+  <details><summary>المراجع ومصادر الصور</summary>
+    <ul>
+      <li><a href="https://editorial.fifamuseum.com/en/" target="_blank" rel="noopener">متحف الفيفا · تأسيس الفيفا وأول بطولتي كأس العالم</a></li>
+      <li><a href="https://www.theifab.com/history/milestones/" target="_blank" rel="noopener">المجلس الدولي لكرة القدم · المحطات التاريخية</a> و<a href="https://www.theifab.com/laws/latest/fouls-and-misconduct/" target="_blank" rel="noopener">القانون 12</a></li>
+      <li><a href="https://www.fifa.com/en/articles/how-morocco-qualified-womens-world-cup-australia-new-zealand-2023" target="_blank" rel="noopener">الفيفا · تاريخ مشاركة المغرب في كأس العالم</a></li>
+      <li>ويكيميديا كومنز · <a href="https://commons.wikimedia.org/wiki/File:Allianzarenapano.jpg" target="_blank" rel="noopener">صورة الملعب · Tobias Kage</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Referee_at_a_football_game.jpg" target="_blank" rel="noopener">مباراة شبابية · Samson Ssemakadde</a>، <a href="https://commons.wikimedia.org/wiki/File:Uruguay_argentina_final.jpg" target="_blank" rel="noopener">أرشيف نهائي 1930</a>، <a href="https://commons.wikimedia.org/wiki/File:Referee_showing_a_yellow_card.jpg" target="_blank" rel="noopener">صورة البطاقة الصفراء · Keiteay</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). عُرضت الصور بأحجام وقصّ يناسبان الشرائح.</li>
+    </ul>
+  </details>
+</section>
+</main>
+<footer>
+  <div class="controls"><button id="prev">السابق</button><output id="count" aria-live="polite"></output><button id="next" class="primary">التالي</button></div>
+  <div class="actions"><span class="keyhint">الأسهم أو المسافة للتنقّل</span><button id="full">ملء الشاشة</button></div>
+</footer>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+const chapters = [...document.querySelectorAll('nav button')];
+const prev = document.querySelector('#prev');
+const next = document.querySelector('#next');
+const full = document.querySelector('#full');
+const count = document.querySelector('#count');
+const bar = document.querySelector('#bar');
+let current = -1;
+
+function show(index, updateHash = true) {
+  if (index < 0 || index >= slides.length || index === current) return;
+  if (current >= 0) {
+    slides[current].hidden = true;
+    slides[current].classList.remove('enter');
+  }
+  current = index;
+  slides[index].hidden = false;
+  slides[index].classList.add('enter');
+  prev.disabled = index === 0;
+  next.disabled = index === slides.length - 1;
+  count.textContent = `${index + 1} / ${slides.length}`;
+  bar.style.width = `${(index + 1) * 100 / slides.length}%`;
+  const chapter = index === 1 ? 1 : index >= 2 && index <= 4 ? 2 : index >= 5 && index <= 7 ? 5 : -1;
+  chapters.forEach(button => button.setAttribute('aria-current', String(Number(button.dataset.go) === chapter)));
+  if (updateHash) location.hash = slides[index].id;
+  window.scrollTo(0, 0);
+}
+
+function showHash() {
+  show(Math.max(0, slides.findIndex(slide => '#' + slide.id === location.hash)), false);
+}
+
+document.querySelectorAll('[data-go]').forEach(button => button.addEventListener('click', () => show(Number(button.dataset.go))));
+prev.addEventListener('click', () => show(current - 1));
+next.addEventListener('click', () => show(current + 1));
+window.addEventListener('hashchange', showHash);
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || (event.key === ' ' && event.target.closest('button, a, summary, input'))) return;
+  const keys = {'ArrowLeft': current + 1, 'ArrowRight': current - 1, 'PageDown': current + 1, 'PageUp': current - 1, ' ': current + 1, 'Home': 0, 'End': slides.length - 1};
+  if (Object.hasOwn(keys, event.key)) {
+    event.preventDefault();
+    show(keys[event.key]);
+  }
+});
+if (!document.fullscreenEnabled) full.hidden = true;
+full.addEventListener('click', async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else await document.documentElement.requestFullscreen();
+  } catch {
+    full.textContent = 'ملء الشاشة غير متاح';
+  }
+});
+document.addEventListener('fullscreenchange', () => {
+  full.textContent = document.fullscreenElement ? 'إنهاء ملء الشاشة' : 'ملء الشاشة';
+});
+showHash();
+</script>
+</body>
+</html>
