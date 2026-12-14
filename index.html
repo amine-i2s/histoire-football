@@ -8,6 +8,10 @@
 <style>
 :root{color-scheme:dark;--bg:#0b1410;--panel:#16231c;--accent:#d6ff64;--ink:#f8fbf3;--muted:#c4d1c7;--edge:#34463a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100dvh;display:flex;flex-direction:column}button,a{font:inherit}button{cursor:pointer;color:var(--ink);background:#182820;border:1px solid var(--edge);border-radius:10px;padding:.65rem .95rem}button:hover:not(:disabled),button[aria-current=true]{border-color:var(--accent);color:var(--accent)}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}a{color:var(--accent)}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(14px,4vw,58px);background:#101b15}header{border-bottom:1px solid var(--edge);flex-wrap:wrap}.brand{font-weight:bold;color:var(--accent)}nav,.controls,.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}nav button{font-size:.9rem}.progress{height:4px;background:#29392e}.progress span{display:block;height:100%;background:var(--accent);transition:width .35s ease}main{flex:1;display:grid;align-items:stretch}.slide{display:grid;align-content:center;min-height:clamp(530px,76vh,850px);padding:clamp(22px,5vw,76px);gap:24px;position:relative}.slide[hidden]{display:none}.slide.enter{animation:appear .45s ease both}@keyframes appear{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:none}}.hero{background:linear-gradient(267deg,#070e0bee 12%,#08110cc9 43%,#08110c20 100%),linear-gradient(0deg,#070e0be0,transparent 45%),url('arena.webp') center/cover}.hero .copy{max-width:760px}.split{grid-template-columns:1.08fr 1fr;align-items:center;gap:clamp(24px,5vw,78px)}.eyebrow{color:var(--accent);font-weight:bold;font-size:clamp(.9rem,1.4vw,1.15rem);margin:0 0 1rem}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(3rem,7.3vw,7rem);line-height:1.15;letter-spacing:-.045em}h1 span{display:block;color:var(--accent)}h2{font-size:clamp(2rem,4.6vw,4.6rem);line-height:1.23;margin-bottom:1.05rem}h3{font-size:clamp(1.12rem,1.9vw,1.55rem);line-height:1.6}p,li{line-height:1.85}.lead{font-size:clamp(1.04rem,1.9vw,1.45rem);color:var(--muted);max-width:58ch;margin-top:.8rem}.names{margin-top:1.7rem;color:var(--ink);font-weight:bold}.primary{background:var(--accent);color:#162000;border-color:var(--accent);font-weight:bold}.primary:hover:not(:disabled){background:#e8ffa8;color:#162000}.hero button{margin-top:1.4rem}.photo img{display:block;width:100%;height:clamp(220px,47vh,510px);object-fit:cover;border-radius:16px;border:1px solid var(--edge)}.photo figcaption{color:var(--muted);padding-top:9px;font-size:.9rem;line-height:1.6}.archive img{image-rendering:auto}.stack{display:grid;gap:12px;margin-top:14px}.event{padding:12px 16px;border-inline-start:3px solid var(--accent);background:var(--panel);border-radius:10px;line-height:1.75}.event b{color:var(--accent);margin-inline-end:.5rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--edge);background:var(--panel);padding:clamp(15px,2vw,28px);border-radius:16px;display:grid;align-content:start;gap:10px}.card p{color:var(--muted)}.card strong{font-size:1.08rem}.card.yellow{border-top:4px solid #ffda58}.card.red{border-top:4px solid #ff777b}.card.neutral{border-top:4px solid #b7c8bc}.yellow strong{color:#ffda58}.red strong{color:#ff969a}.note{font-size:1rem;color:var(--muted)}details{border:1px solid var(--edge);border-radius:10px;padding:12px 16px;background:var(--panel)}summary{cursor:pointer;font-weight:bold}details p,details ul{margin-top:.6rem}footer{border-top:1px solid var(--edge);flex-wrap:wrap}output{direction:ltr;color:var(--muted);font-variant-numeric:tabular-nums}.keyhint{color:var(--muted);font-size:.85rem}
 @media(max-width:770px){.split,.grid{grid-template-columns:1fr}.slide{min-height:calc(100dvh - 155px)}.photo img{height:260px}.hero{background-position:58% center}.keyhint{display:none}nav{width:100%}nav button{flex:auto;padding:.5rem .35rem}.slide{gap:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.visual{min-height:clamp(240px,47vh,510px);display:grid;place-content:center;gap:12px;padding:clamp(12px,3vw,42px);background:#14261c;border:1px solid var(--edge);border-radius:16px}
+.visual.timeline{width:100%;align-content:center;justify-content:stretch}.milestone{display:flex;align-items:center;gap:18px;padding:12px;border-bottom:1px solid #425547;font-weight:bold}.milestone bdi{color:var(--accent);font-size:clamp(1.1rem,2.4vw,2rem);min-width:5ch}
+.visual svg{display:block;width:100%;max-height:48vh}.visual.field{display:block;background:#19432e}.visual.time{grid-template-columns:1fr 1fr;place-content:center stretch}.half{padding:1.2rem .6rem;text-align:center;border:1px solid #66866d;border-radius:14px}.half b{display:block;color:var(--accent);font-size:clamp(2.2rem,6vw,5.4rem);line-height:1}.extra{grid-column:1/-1;text-align:center}.visual.cards{grid-template-columns:repeat(3,minmax(0,1fr));place-content:center stretch;text-align:center;font-size:.93rem}.visual.cards b{display:block;width:52px;height:72px;border:2px solid #a0b6a5;margin:0 auto 8px;border-radius:6px}.visual.cards .yellow b{border-color:#ffda58;background:#ffda58}.visual.cards .red b{border-color:#ff777b;background:#ff777b}.visual.review{grid-template-columns:1fr 1fr;place-content:center stretch}.visual.review div{padding:1rem .5rem;border:1px solid #66866d;border-radius:10px;text-align:center}.photo img.archive-photo{object-fit:contain;background:#101710}
 </style>
 </head>
 <body>
@@ -15,8 +19,8 @@
   <div class="brand">تاريخ كرة القدم</div>
   <nav aria-label="محاور العرض">
     <button data-go="1">التقديم العام</button>
-    <button data-go="2">تاريخ اللعبة</button>
-    <button data-go="5">تاريخ القوانين</button>
+    <button data-go="5">تاريخ اللعبة</button>
+    <button data-go="15">تاريخ القوانين</button>
   </nav>
 </header>
 <div class="progress" aria-hidden="true"><span id="bar"></span></div>
@@ -30,90 +34,36 @@
     <button class="primary" data-go="1">ابدأ العرض</button>
   </div>
 </section>
-<section class="slide split" id="overview" hidden>
-  <div>
-    <p class="eyebrow">المحور الأول · يوسف</p>
-    <h2>تقديم عام حول كرة القدم</h2>
-    
-    <div class="stack">
-      <div class="event"><b>بدنيًا</b> الجري والتنسيق</div>
-      <div class="event"><b>تربويًا</b> التعاون واحترام القواعد</div>
-      <div class="event"><b>اجتماعيًا</b> المدارس والأحياء والأندية</div>
-    </div>
-  </div>
-  <figure class="photo"><img src="youth.webp" alt="لاعبون وحكم خلال مباراة لكرة القدم بين فرق شبابية"><figcaption>مباراة كرة قدم شبابية في أوغندا</figcaption></figure>
-</section>
-<section class="slide" id="origins" hidden>
-  <div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>من ألعاب الكرة إلى كرة القدم الحديثة</h2></div>
-  <div class="grid">
-    <article class="card"><h3>تسوجو وكيماري</h3></article>
-    <article class="card"><h3><bdi>1863</bdi> · القواعد الأولى في لندن</h3></article>
-    <article class="card"><h3><bdi>1904</bdi> · تأسيس الفيفا</h3></article>
-  </div>
-</section>
-<section class="slide split" id="world" hidden>
-  <div>
-    <p class="eyebrow">المحور الثاني · أمين باركي</p>
-    <h2>كرة القدم تصبح عالمية</h2>
-    <div class="stack">
-      <div class="event"><b>1930</b> أول كأس عالم للرجال · الأوروغواي</div>
-      <div class="event"><b>1991</b> أول كأس عالم للسيدات · الصين</div>
-    </div>
-  </div>
-  <figure class="photo archive"><img src="final.webp" alt="صورة أرشيفية بالأبيض والأسود من نهائي الأوروغواي والأرجنتين سنة 1930"><figcaption>الأوروغواي والأرجنتين · نهائي أول كأس عالم للرجال، 1930</figcaption></figure>
-</section>
-<section class="slide" id="morocco" hidden>
-  <div>
-    <p class="eyebrow">المحور الثاني · أمين باركي</p>
-    <h2>المغرب في كأس العالم</h2>
-    <div class="grid">
-      <article class="card"><h3>2022 · نصف نهائي مونديال قطر</h3></article>
-      <article class="card"><h3>2023 · أول مشاركة مغربية في مونديال السيدات</h3></article>
-    </div>
-  </div>
-</section>
-<section class="slide split" id="laws" hidden>
-  <div>
-    <p class="eyebrow">المحور الثالث · إلياس مجي</p>
-    <h2>تاريخ قوانين كرة القدم</h2>
-    <div class="stack">
-      <div class="event"><b>1886</b> تأسيس المجلس الدولي لكرة القدم <bdi>IFAB</bdi></div>
-      <div class="event"><b>1891</b> إدخال ركلة الجزاء</div>
-      <div class="event"><b>1970</b> البطاقتان الصفراء والحمراء</div>
-      <div class="event"><b>1992</b> قانون إعادة الكرة إلى الحارس</div>
-      <div class="event"><b>2018</b> اعتماد حكم الفيديو المساعد <bdi>VAR</bdi></div>
-    </div>
-  </div>
-  <figure class="photo"><img src="ref.webp" alt="الحكم هومبرتو بانخوي يشهر البطاقة الصفراء خلال مباراة"><figcaption>إشهار البطاقة الصفراء</figcaption></figure>
-</section>
-<section class="slide" id="scale" hidden>
-  <div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>سُلّم المخالفات</h2></div>
-  <div class="grid">
-    <article class="card neutral"><h3>الإهمال</h3><strong>دون بطاقة</strong></article>
-    <article class="card yellow"><h3>التهوّر</h3><strong>إنذار · بطاقة صفراء</strong></article>
-    <article class="card red"><h3>القوة المفرطة</h3><strong>طرد · بطاقة حمراء</strong></article>
-  </div>
-</section>
-<section class="slide" id="example" hidden>
-  <div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>كيف يُستأنف اللعب؟</h2></div>
-  <div class="grid">
-    <article class="card"><h3>ركلة حرّة مباشرة</h3><strong>خارج منطقة الجزاء</strong></article>
-    <article class="card"><h3>ركلة جزاء</h3><strong>داخل منطقة الجزاء</strong></article>
-    <article class="card"><h3>القرار التأديبي</h3><strong>تقدير درجة التدخّل</strong></article>
-  </div>
-</section>
-<section class="slide" id="conclusion" hidden>
-  <div><p class="eyebrow">خاتمة العرض</p><h2>من قواعد مشتركة إلى لعبة عالمية</h2></div>
-  <details><summary>سؤال للنقاش</summary><p>هل يمكن أن يحتسب الحكم ركلة جزاء دون إشهار بطاقة؟</p></details>
-  <details><summary>المراجع ومصادر الصور</summary>
+<section class="slide split" id="overview" hidden><div><p class="eyebrow">المحور الأول · يوسف</p><h2>ما كرة القدم؟</h2><div class="stack"><div class="event">رياضة جماعية</div><div class="event">فريقان · 11 لاعبًا لكل فريق</div></div></div><figure class="photo"><img src="youth.webp" alt="مباراة شبابية في أوغندا"><figcaption>مباراة شبابية في أوغندا</figcaption></figure></section>
+<section class="slide split" id="positions" hidden><div><p class="eyebrow">المحور الأول · يوسف</p><h2>أدوار اللاعبين</h2><div class="stack"><div class="event">Goalkeeper</div><div class="event">Defenders · Midfielders · Forwards</div></div></div><figure class="photo"><div class="visual field"><svg viewBox="0 0 540 300" aria-hidden="true"><defs><marker id="arrow-positions" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#d6ff64"/></marker></defs><g fill="none" stroke="#c5e3cc" stroke-width="3"><path d="M40 26H500V274H40Z M40 65H130V235H40 M40 111H85V189H40 M40 122H18V178H40"/><path d="M270 26V274"/><circle cx="270" cy="150" r="42"/></g><path d="M120 163 L255 100 L410 147" fill="none" stroke="#d6ff64" stroke-width="6" marker-mid="url(#arrow-positions)" marker-end="url(#arrow-positions)"/><circle cx="110" cy="166" r="11" fill="#f8fbf3"/><circle cx="255" cy="100" r="11" fill="#f8fbf3"/><circle cx="420" cy="149" r="11" fill="#f8fbf3"/></svg></div><figcaption>مسار تمريرة من الدفاع إلى الهجوم</figcaption></figure></section>
+<section class="slide split" id="duration" hidden><div><p class="eyebrow">المحور الأول · يوسف</p><h2>مدة المباراة</h2><div class="stack"><div class="event">45 دقيقة لكل شوط</div><div class="event">Added Time</div></div></div><figure class="photo"><div class="visual time"><div class="half"><b>45′</b>الشوط الأول</div><div class="half"><b>45′</b>الشوط الثاني</div><div class="extra">+ Added Time</div></div></figure></section>
+<section class="slide split" id="education" hidden><div><p class="eyebrow">المحور الأول · يوسف</p><h2>كرة القدم نشاط بدني واجتماعي</h2><div class="stack"><div class="event">الحركة</div><div class="event">التعاون</div><div class="event">احترام القواعد</div></div></div><figure class="photo"><img src="youth.webp" alt="مباراة شبابية في أوغندا"><figcaption>مباراة شبابية في أوغندا</figcaption></figure></section>
+<section class="slide split" id="origins" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>Cuju · الصين</h2><div class="stack"><div class="event">ركل الكرة بالقدم</div></div></div><figure class="photo"><img class="archive-photo" src="cuju.webp" alt="لوحة تاريخية تُظهر ممارسة Cuju في الصين"><figcaption>لوحة تاريخية تُظهر ممارسة Cuju في الصين</figcaption></figure></section>
+<section class="slide split" id="kemari" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>Kemari · اليابان</h2><div class="stack"><div class="event">إبقاء الكرة في الهواء</div><div class="event">تعاون المشاركين</div></div></div><figure class="photo"><img class="archive-photo" src="kemari.webp" alt="صورة أرشيفية للعبة Kemari في اليابان، نحو 1930"><figcaption>صورة أرشيفية للعبة Kemari في اليابان، نحو 1930</figcaption></figure></section>
+<section class="slide split" id="early-rules" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>قبل توحيد القواعد</h2><div class="stack"><div class="event">1848 · Cambridge Rules</div><div class="event">Sheffield Rules</div></div></div><figure class="photo"><div class="visual timeline"><div class="milestone"><bdi>1848</bdi><span>Cambridge Rules</span></div><div class="milestone"><span>Sheffield Rules</span></div></div></figure></section>
+<section class="slide split" id="fa" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>تأسيس The Football Association</h2><div class="stack"><div class="event">26 أكتوبر 1863 · لندن</div><div class="event">Ebenezer Cobb Morley</div></div></div><figure class="photo"><div class="visual timeline"><div class="milestone"><bdi>26 أكتوبر 1863</bdi><span>لندن</span></div><div class="milestone"><span>Ebenezer Cobb Morley</span></div></div></figure></section>
+<section class="slide split" id="matches" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>من الأندية إلى المنافسات</h2><div class="stack"><div class="event">1871–1872 · FA Cup</div><div class="event">1872 · Glasgow</div><div class="event">1888 · Football League</div></div></div><figure class="photo"><img class="archive-photo" src="glasgow.webp" alt="رسم تاريخي لمباراة اسكتلندا وإنجلترا سنة 1872"><figcaption>رسم تاريخي لمباراة اسكتلندا وإنجلترا سنة 1872</figcaption></figure></section>
+<section class="slide split" id="brazil" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>انتشار اللعبة إلى البرازيل</h2><div class="stack"><div class="event">بريطانيا → São Paulo</div><div class="event">1895 · مباراة Charles Miller</div></div></div><figure class="photo"><img class="archive-photo" src="miller.webp" alt="صورة Charles Miller نحو 1893"><figcaption>صورة Charles Miller نحو 1893</figcaption></figure></section>
+<section class="slide split" id="fifa" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>تأسيس FIFA</h2><div class="stack"><div class="event">1904 · باريس</div><div class="event">تنظيم كرة القدم دوليًا</div></div></div><figure class="photo"><div class="visual timeline"><div class="milestone"><bdi>1904</bdi><span>باريس</span></div><div class="milestone"><span>تنظيم كرة القدم دوليًا</span></div></div></figure></section>
+<section class="slide split" id="world" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>أول كأس عالم للرجال</h2><div class="stack"><div class="event">1930 · الأوروغواي</div><div class="event">الأوروغواي 4–2 الأرجنتين</div></div></div><figure class="photo"><img class="archive-photo" src="final.webp" alt="نهائي الأوروغواي والأرجنتين في كأس العالم 1930"><figcaption>نهائي الأوروغواي والأرجنتين في كأس العالم 1930</figcaption></figure></section>
+<section class="slide split" id="continental" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>اتساع المنافسات</h2><div class="stack"><div class="event">1957 · أول AFCON في الخرطوم</div><div class="event">1991 · أول FIFA Women’s World Cup في الصين</div></div></div><figure class="photo"><div class="visual timeline"><div class="milestone"><bdi>1957</bdi><span>أول AFCON في الخرطوم</span></div><div class="milestone"><bdi>1991</bdi><span>أول FIFA Women’s World Cup في الصين</span></div></div></figure></section>
+<section class="slide split" id="morocco" hidden><div><p class="eyebrow">المحور الثاني · أمين باركي</p><h2>المغرب في كأس العالم</h2><div class="stack"><div class="event">1970 · أول مشاركة للرجال</div><div class="event">1986 · الأدوار الإقصائية</div><div class="event">2022 · نصف النهائي</div><div class="event">2023 · أول مشاركة للسيدات</div></div></div><figure class="photo"><div class="visual timeline"><div class="milestone"><bdi>1970</bdi><span>أول مشاركة للرجال</span></div><div class="milestone"><bdi>1986</bdi><span>الأدوار الإقصائية</span></div><div class="milestone"><bdi>2022</bdi><span>نصف النهائي</span></div><div class="milestone"><bdi>2023</bdi><span>أول مشاركة للسيدات</span></div></div></figure></section>
+<section class="slide split" id="laws" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>IFAB وظهور ركلة الجزاء</h2><div class="stack"><div class="event">1886 · تأسيس IFAB</div><div class="event">1891 · Penalty Kick</div></div></div><figure class="photo"><div class="visual field"><svg viewBox="0 0 540 300" aria-hidden="true"><defs><marker id="arrow-laws" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#d6ff64"/></marker></defs><g fill="none" stroke="#c5e3cc" stroke-width="3"><path d="M40 26H500V274H40Z M40 65H295V235H40 M40 111H85V189H40 M40 122H18V178H40"/></g><circle cx="145" cy="146" r="10" fill="#f8fbf3"/><circle cx="255" cy="114" r="10" fill="#d6ff64"/><circle cx="360" cy="176" r="10" fill="#ffdb68"/></svg></div><figcaption>رسم يبيّن موضع علامة الجزاء</figcaption></figure></section>
+<section class="slide split" id="cards" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>البطاقات في كأس العالم</h2><div class="stack"><div class="event">1970 · Yellow Card وRed Card</div></div></div><figure class="photo"><img src="ref.webp" alt="صورة حكم يشهر البطاقة الصفراء"><figcaption>صورة حكم يشهر البطاقة الصفراء</figcaption></figure></section>
+<section class="slide split" id="var" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>حكم الفيديو المساعد</h2><div class="stack"><div class="event">2018 · VAR</div><div class="event">هدف · ركلة جزاء · طرد مباشر · هوية اللاعب</div></div></div><figure class="photo"><div class="visual review"><div>هدف</div><div>ركلة جزاء</div><div>طرد مباشر</div><div>هوية اللاعب</div></div></figure></section>
+<section class="slide split" id="back-pass" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>إعادة الكرة إلى الحارس</h2><div class="stack"><div class="event">1992 · Back-pass Rule</div><div class="event">Indirect Free Kick</div></div></div><figure class="photo"><div class="visual field"><svg viewBox="0 0 540 300" aria-hidden="true"><defs><marker id="arrow-back-pass" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#d6ff64"/></marker></defs><g fill="none" stroke="#c5e3cc" stroke-width="3"><path d="M40 26H500V274H40Z M40 65H130V235H40 M40 111H85V189H40 M40 122H18V178H40"/><path d="M270 26V274"/><circle cx="270" cy="150" r="42"/></g><path d="M330 170 Q242 65 110 145" fill="none" stroke="#d6ff64" stroke-width="6" marker-end="url(#arrow-back-pass)"/><circle cx="340" cy="175" r="12" fill="#ffdb68"/><circle cx="95" cy="147" r="12" fill="#f8fbf3"/></svg></div><figcaption>رسم يوضّح التمرير بالقدم إلى الحارس</figcaption></figure></section>
+<section class="slide split" id="scale" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>سُلّم المخالفات</h2><div class="stack"><div class="event">Careless · إهمال</div><div class="event">Reckless · تهوّر</div><div class="event">Excessive Force · قوة مفرطة</div></div></div><figure class="photo"><div class="visual cards"><div><b></b>دون بطاقة</div><div class="yellow"><b></b>Yellow Card</div><div class="red"><b></b>Red Card</div></div></figure></section>
+<section class="slide split" id="scale-examples" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>ثلاثة تدخّلات وثلاثة قرارات</h2><div class="stack"><div class="event">خطأ في التوقيت</div><div class="event">تجاهل الخطر</div><div class="event">تعريض المنافس للخطر</div></div></div><figure class="photo"><div class="visual cards"><div><b></b>دون بطاقة</div><div class="yellow"><b></b>Yellow Card</div><div class="red"><b></b>Red Card</div></div></figure></section>
+<section class="slide split" id="example" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>داخل منطقة الجزاء أم خارجها؟</h2><div class="stack"><div class="event">خارج المنطقة · Direct Free Kick</div><div class="event">داخل المنطقة · Penalty Kick</div></div></div><figure class="photo"><div class="visual field"><svg viewBox="0 0 540 300" aria-hidden="true"><defs><marker id="arrow-example" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#d6ff64"/></marker></defs><g fill="none" stroke="#c5e3cc" stroke-width="3"><path d="M40 26H500V274H40Z M40 65H295V235H40 M40 111H85V189H40 M40 122H18V178H40"/></g><circle cx="145" cy="146" r="10" fill="#f8fbf3"/><circle cx="255" cy="114" r="10" fill="#d6ff64"/><circle cx="360" cy="176" r="10" fill="#ffdb68"/></svg></div><figcaption>رسم يبيّن حدود منطقة الجزاء</figcaption></figure></section>
+<section class="slide split" id="discipline" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>ركلة الجزاء والبطاقة</h2><div class="stack"><div class="event">استئناف اللعب · Penalty Kick</div><div class="event">البطاقة حسب خطورة التدخّل</div></div></div><figure class="photo"><div class="visual cards"><div><b></b>دون بطاقة</div><div class="yellow"><b></b>Yellow Card</div><div class="red"><b></b>Red Card</div></div></figure></section>
+<section class="slide split" id="conclusion" hidden><div><p class="eyebrow">المحور الثالث · إلياس مجي</p><h2>من قواعد مشتركة إلى لعبة عالمية</h2><div class="stack"><div class="event">قواعد مشتركة</div><div class="event">منافسات منتظمة</div><div class="event">بطولات دولية</div></div></div><figure class="photo"><img src="arena.webp" alt="ملعب Allianz Arena خلال مباراة"><figcaption>ملعب Allianz Arena خلال مباراة</figcaption></figure><details><summary>المراجع ومصادر الصور</summary>
     <ul>
       <li><a href="https://editorial.fifamuseum.com/en/" target="_blank" rel="noopener">متحف الفيفا · تأسيس الفيفا وأول بطولتي كأس العالم</a></li>
       <li><a href="https://www.theifab.com/history/milestones/" target="_blank" rel="noopener">المجلس الدولي لكرة القدم · المحطات التاريخية</a> و<a href="https://www.theifab.com/laws/latest/fouls-and-misconduct/" target="_blank" rel="noopener">القانون 12</a></li>
       <li><a href="https://www.fifa.com/en/articles/how-morocco-qualified-womens-world-cup-australia-new-zealand-2023" target="_blank" rel="noopener">الفيفا · تاريخ مشاركة المغرب في كأس العالم</a></li>
       <li>ويكيميديا كومنز · <a href="https://commons.wikimedia.org/wiki/File:Allianzarenapano.jpg" target="_blank" rel="noopener">صورة الملعب · Tobias Kage</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Referee_at_a_football_game.jpg" target="_blank" rel="noopener">مباراة شبابية · Samson Ssemakadde</a>، <a href="https://commons.wikimedia.org/wiki/File:Uruguay_argentina_final.jpg" target="_blank" rel="noopener">أرشيف نهائي 1930</a>، <a href="https://commons.wikimedia.org/wiki/File:Referee_showing_a_yellow_card.jpg" target="_blank" rel="noopener">صورة البطاقة الصفراء · Keiteay</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). عُرضت الصور بأحجام وقصّ يناسبان الشرائح.</li>
-    </ul>
-  </details>
-</section>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Emperor_Taizu_play_Cuju_2.JPG" target="_blank" rel="noopener">لوحة Cuju التاريخية</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kemari_Fussballspiel_Japan_um_1930_01.jpg" target="_blank" rel="noopener">صورة Kemari · Bamberka / CC0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:England_v_Scotland_(1872).jpg" target="_blank" rel="noopener">رسم مباراة 1872</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Charles_Miller.jpg" target="_blank" rel="noopener">صورة Charles Miller</a></li></ul>
+  </details></section>
 </main>
 <footer>
   <div class="controls"><button id="prev">السابق</button><output id="count" aria-live="polite"></output><button id="next" class="primary">التالي</button></div>
@@ -142,7 +92,7 @@ function show(index, updateHash = true) {
   next.disabled = index === slides.length - 1;
   count.textContent = `${index + 1} / ${slides.length}`;
   bar.style.width = `${(index + 1) * 100 / slides.length}%`;
-  const chapter = index === 1 ? 1 : index >= 2 && index <= 4 ? 2 : index >= 5 && index <= 7 ? 5 : -1;
+  const chapter = index >= 1 && index < 5 ? 1 : index >= 5 && index < 15 ? 5 : index >= 15 ? 15 : -1;
   chapters.forEach(button => button.setAttribute('aria-current', String(Number(button.dataset.go) === chapter)));
   if (updateHash) location.hash = slides[index].id;
   window.scrollTo(0, 0);
